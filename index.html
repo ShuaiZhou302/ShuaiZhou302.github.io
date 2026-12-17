@@ -133,6 +133,10 @@
         <h2 class="section-title" id="news-title">News</h2>
         <ul class="news-list" id="news-list">
           <li>
+            <span class="news-date">2026/12</span>
+            <span class="news-body"><a href="https://uniwam.github.io/">UniWAM</a> was accepted to ICLR 2027.</span>
+          </li>
+          <li>
             <span class="news-date">2026/10</span>
             <span class="news-body"><a href="https://humanoid-touch-dream.github.io/">HTD</a> received Best Paper Award at IROS 2026 PWMS Workshop.</span>
           </li>
@@ -140,7 +144,7 @@
             <span class="news-date">2026/09</span>
             <span class="news-body"><a href="https://multi-robot-lamp.github.io/">LAMP</a> is featured by <a href="https://www.ri.cmu.edu/lamp-helps-robots-find-a-way-through/">CMU RI</a>.</span>
           </li>
-          <li>
+          <li class="news-older">
             <span class="news-date">2026/08</span>
             <span class="news-body">Join <a href="https://www.ri.cmu.edu/">CMU RI</a> as an <a href="https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/">MSR</a>.</span>
           </li>
@@ -216,30 +220,7 @@
 
         <div class="pub-panel is-active" id="pub-list-panel">
           <div class="pub-list" id="pub-list">
-            <article class="pub" data-selected="true" data-sel-order="1" data-topic="foundation">
-              <div class="pub-visual">
-                <button type="button" class="pub-media" aria-expanded="false" aria-controls="pub-authors-1" aria-label="Show authors for UniWAM: Unified World-Action Model">
-                <span class="pub-badge">Foundation Model</span>
-                <video playsinline autoplay loop muted poster="images/loading-icon.gif" src="images/uniwam.mp4" aria-label="UniWAM teaser"></video>
-              </button>
-                <div class="pub-authors-overlay" id="pub-authors-1" hidden>
-                  <p class="pub-authors-heading">Authors</p>
-                  <p class="pub-authors"><a href="https://chris1220313648.github.io/">Jiayi Chen</a>, <a href="https://songwxuan.github.io/">Wenxuan Song</a>, <a href="https://jbo-wang.github.io/">Jingbo Wang</a>, <strong>Shuai Zhou</strong>, <a href="https://github.com/gxccc123">Xicheng Gong</a>, <a href="https://scholar.google.com/citations?user=du0rNTwAAAAJ&amp;hl=zh-CN">Zehua Fan</a>, <a href="https://github.com/Chowzy069">Ziyang Zhou</a>, <a href="https://scholar.google.com/citations?user=Od0fj2gAAAAJ&amp;hl=zh-CN">Junwu E</a>, <a href="https://haodong-yan.github.io/">Haodong Yan</a>, <a href="https://haofuly.github.io/">Fuhao Li</a>, <a href="https://openreview.net/profile?id=~Qize_Yu1">Qize Yu</a>, <a href="https://openreview.net/profile?id=~Xu_Huang14">Xu Huang</a>, <a href="https://scholar.google.com/citations?user=2xR6P5AAAAAJ&amp;hl=en">Pengwei Wang</a>, <a href="https://openreview.net/profile?id=~Wen_Chen4">Wen Chen</a>, <a href="https://sites.google.com/view/shunbozhou">Shunbo Zhou</a>, <a href="https://sites.google.com/view/haoangli/homepage">Haoang Li</a></p>
-                </div>
-              </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://uniwam.github.io/">UniWAM: Unified World-Action Model</a></h3>
-                <p class="pub-venue">Under Review</p>
-                <p class="pub-tldr"><strong>TL;DR:</strong> VLAs inherit strong reasoning, but action-only supervision provides limited grounding in world dynamics; world-action models capture dynamics but remain limited in semantic reasoning and generalization. UniWAM unifies a VLM reasoner, a video world model, and an action expert in one model, co-trained on ~10k hours of human and robot data annotated with our EgoANT pipeline. It sets SOTA on LIBERO (99.2%) and LIBERO-Plus (92.6%), and human data keeps paying off as scale grows.</p>
-                <div class="pub-links">
-                  <a href="https://arxiv.org/abs/2610.02054">paper</a>
-                  <a href="https://uniwam.github.io/">project</a>
-                  <a href="https://github.com/UniWAM/UniWAM">code</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="pub" data-selected="true" data-sel-order="2" data-topic="active-perception">
+            <article class="pub" data-selected="true" data-sel-order="1" data-topic="active-perception">
               <div class="pub-visual">
                 <button type="button" class="pub-media" aria-expanded="false" aria-controls="pub-authors-2" aria-label="Show authors for ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware">
                 <span class="pub-badge">Active Perception</span>
@@ -283,7 +264,7 @@
               </div>
             </article>
 
-            <article class="pub" data-selected="true" data-sel-order="3" data-topic="manipulation">
+            <article class="pub" data-selected="true" data-sel-order="2" data-topic="manipulation">
               <div class="pub-visual">
                 <button type="button" class="pub-media" aria-expanded="false" aria-controls="pub-authors-4" aria-label="Show authors for EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming">
                 <span class="pub-badge">Loco-Manipulation</span>
@@ -302,6 +283,51 @@
                   <a href="https://egox-dream.github.io/assets/egox.pdf">paper</a>
                   <a href="https://egox-dream.github.io/">project</a>
                   <a href="https://github.com/egox-dream/egox">code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub" data-topic="heuristic">
+              <div class="pub-visual">
+                <button type="button" class="pub-media" aria-expanded="false" aria-controls="pub-authors-7" aria-label="Show authors for LSRP*: Scalable and Anytime Planning for Multi-Agent Path Finding with Asynchronous Actions">
+                <span class="pub-badge">Heuristic Search</span>
+                <img src="images/lsrpstar.png" alt="LSRP* teaser" width="440" height="275">
+              </button>
+                <div class="pub-authors-overlay" id="pub-authors-7" hidden>
+                  <p class="pub-authors-heading">Authors</p>
+                  <p class="pub-authors">Dachuan Liu*, <strong>Shuai Zhou</strong>*, <a href="https://eggeek.github.io/">Shizhe Zhao</a>, <a href="https://rap-lab.github.io/team/zren/">Zhongqiang Ren</a></p>
+                </div>
+              </div>
+              <div class="pub-body">
+                <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.10363">LSRP*: Scalable and Anytime Planning for Multi-Agent Path Finding with Asynchronous Actions</a></h3>
+                <p class="pub-venue">Under Review<br>SoCS 2025</p>
+                <p class="pub-tldr"><strong>TL;DR:</strong> Fast asynchronous MAPF solutions shouldn’t have to be poor ones. LSRP* makes LSRP anytime, improving solution quality for as long as the time budget allows. It handles 25% more agents and cuts solution cost by up to 40%, at up to 1,000 agents.</p>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2611.10363">paper</a>
+                  <a href="https://rap-lab.github.io/research/mapfaa">project</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub" data-selected="true" data-sel-order="3" data-topic="foundation">
+              <div class="pub-visual">
+                <button type="button" class="pub-media" aria-expanded="false" aria-controls="pub-authors-1" aria-label="Show authors for UniWAM: Unified World-Action Model">
+                <span class="pub-badge">Foundation Model</span>
+                <video playsinline autoplay loop muted poster="images/loading-icon.gif" src="images/uniwam.mp4" aria-label="UniWAM teaser"></video>
+              </button>
+                <div class="pub-authors-overlay" id="pub-authors-1" hidden>
+                  <p class="pub-authors-heading">Authors</p>
+                  <p class="pub-authors"><a href="https://chris1220313648.github.io/">Jiayi Chen</a>, <a href="https://songwxuan.github.io/">Wenxuan Song</a>, <a href="https://jbo-wang.github.io/">Jingbo Wang</a>, <strong>Shuai Zhou</strong>, <a href="https://github.com/gxccc123">Xicheng Gong</a>, <a href="https://scholar.google.com/citations?user=du0rNTwAAAAJ&amp;hl=zh-CN">Zehua Fan</a>, <a href="https://github.com/Chowzy069">Ziyang Zhou</a>, <a href="https://scholar.google.com/citations?user=Od0fj2gAAAAJ&amp;hl=zh-CN">Junwu E</a>, <a href="https://haodong-yan.github.io/">Haodong Yan</a>, <a href="https://haofuly.github.io/">Fuhao Li</a>, <a href="https://openreview.net/profile?id=~Qize_Yu1">Qize Yu</a>, <a href="https://openreview.net/profile?id=~Xu_Huang14">Xu Huang</a>, <a href="https://scholar.google.com/citations?user=2xR6P5AAAAAJ&amp;hl=en">Pengwei Wang</a>, <a href="https://openreview.net/profile?id=~Wen_Chen4">Wen Chen</a>, <a href="https://sites.google.com/view/shunbozhou">Shunbo Zhou</a>, <a href="https://sites.google.com/view/haoangli/homepage">Haoang Li</a></p>
+                </div>
+              </div>
+              <div class="pub-body">
+                <h3 class="pub-title"><a href="https://uniwam.github.io/">UniWAM: Unified World-Action Model</a></h3>
+                <p class="pub-venue">ICLR 2027</p>
+                <p class="pub-tldr"><strong>TL;DR:</strong> VLAs inherit strong reasoning, but action-only supervision provides limited grounding in world dynamics; world-action models capture dynamics but remain limited in semantic reasoning and generalization. UniWAM unifies a VLM reasoner, a video world model, and an action expert in one model, co-trained on ~10k hours of human and robot data annotated with our EgoANT pipeline. It sets SOTA on LIBERO (99.2%) and LIBERO-Plus (92.6%), and human data keeps paying off as scale grows.</p>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2610.02054">paper</a>
+                  <a href="https://uniwam.github.io/">project</a>
+                  <a href="https://github.com/UniWAM/UniWAM">code</a>
                 </div>
               </div>
             </article>
@@ -349,28 +375,6 @@
                   <a href="https://arxiv.org/abs/2604.13015/">paper</a>
                   <a href="https://humanoid-touch-dream.github.io/">project</a>
                   <a href="https://github.com/chrisyrniu/humanoid-touch-dream">code</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="pub" data-topic="heuristic">
-              <div class="pub-visual">
-                <button type="button" class="pub-media" aria-expanded="false" aria-controls="pub-authors-7" aria-label="Show authors for LSRP*: Scalable and Anytime Planning for Multi-Agent Path Finding with Asynchronous Actions">
-                <span class="pub-badge">Heuristic Search</span>
-                <img src="images/lsrpstar.png" alt="LSRP* teaser" width="440" height="275">
-              </button>
-                <div class="pub-authors-overlay" id="pub-authors-7" hidden>
-                  <p class="pub-authors-heading">Authors</p>
-                  <p class="pub-authors">Dachuan Liu*, <strong>Shuai Zhou</strong>*, <a href="https://eggeek.github.io/">Shizhe Zhao</a>, <a href="https://rap-lab.github.io/team/zren/">Zhongqiang Ren</a></p>
-                </div>
-              </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.10363">LSRP*: Scalable and Anytime Planning for Multi-Agent Path Finding with Asynchronous Actions</a></h3>
-                <p class="pub-venue">Under Review<br>SoCS 2025</p>
-                <p class="pub-tldr"><strong>TL;DR:</strong> Fast asynchronous MAPF solutions shouldn’t have to be poor ones. LSRP* makes LSRP anytime, improving solution quality for as long as the time budget allows. It handles 25% more agents and cuts solution cost by up to 40%, at up to 1,000 agents.</p>
-                <div class="pub-links">
-                  <a href="https://arxiv.org/abs/2611.10363">paper</a>
-                  <a href="https://rap-lab.github.io/research/mapfaa">project</a>
                 </div>
               </div>
             </article>
